@@ -6,6 +6,15 @@ You upload a table, with or without a question. FLORN AI chooses what to investi
 
 [Website](https://florn.ai/) · [About FLORN AI](https://florn.ai/about) · [Public results](https://florn.ai/results) · [YouTube](https://www.youtube.com/@FLORN-AI) · [Français](https://florn.ai/fr/)
 
+## Start from your question
+
+| Your question | Where to look |
+| --- | --- |
+| Do the numbers in a paper match its Excel workbook? | [Check a paper against its spreadsheet](https://florn.ai/guides/verify-paper-spreadsheet) |
+| Is there a Simpson’s paradox in my CSV? | [Detect it group by group](https://florn.ai/use-cases/simpsons-paradox-hospital-example), or [replay it with the penguins](https://github.com/FLORN-AI/palmer-penguins-demo) |
+| Can I trust an AI-generated data analysis? Leakage, duplicates, misleading correlations | [Test your AI on one file with six known traps](https://huggingface.co/datasets/FLORNAI/six-traps-one-file) |
+| Can a tool find a formula in one CSV and test it on a second file? | [A worked example with the files](https://huggingface.co/datasets/FLORNAI/qcg-blind-prediction) |
+
 ## Four fields, one tool
 
 | Field | What FLORN found | What it does not show |
